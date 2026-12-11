@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>شونق × بونق — الموقع</title>
+<meta name="description" content="موقع معجبين غير رسمي عن صانع المحتوى السعودي شونق إكس بونق. القنوات، المحتوى، وكود الآيتم شوب.">
+<meta name="theme-color" content="#0b0b10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Lalezar&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+<div class="glow" id="glow"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top"><span>SXB</span><i></i></a>
+  <nav class="links">
+    <a href="#stats">الأرقام</a>
+    <a href="#work">المحتوى</a>
+    <a href="#code">الكود</a>
+    <a href="#play">العب</a>
+    <a href="#channels">القنوات</a>
+  </nav>
+  <a class="btn btn-sm" href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener">اشترك</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-in">
+      <p class="eyebrow"><b class="dot"></b> موقع معجبين · السعودية</p>
+      <h1 class="mega">
+        <span class="line"><em>شونق</em></span>
+        <span class="line"><i class="x">×</i><em>بونق</em></span>
+      </h1>
+      <p class="lead">أحد أكبر صنّاع المحتوى العرب في عالم الألعاب. تحديات، مغامرات، وفورتنايت بأسلوب ما يشبه أحد.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener">شاهد على يوتيوب</a>
+        <a class="btn btn-ghost" href="#play">تحدَّ بونق</a>
+      </div>
+    </div>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 300 300">
+        <defs><path id="circ" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"/></defs>
+        <text class="ring"><textPath href="#circ">SXB • 24M SUBSCRIBERS • FORTNITE • KSA • SXB • 24M SUBSCRIBERS • FORTNITE • KSA •</textPath></text>
+      </svg>
+      <div class="badge-core"><strong>24<small>M</small></strong><span>مشترك</span></div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+  <section class="sec" id="stats">
+    <div class="sec-head reveal"><span class="tag">01 / الأرقام</span><h2>مجتمع بحجم دولة.</h2></div>
+    <div class="bento" id="bento"></div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="sec-head reveal"><span class="tag">02 / المحتوى</span><h2>ما يصنعه.</h2></div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="sec" id="code">
+    <div class="codebox reveal">
+      <div>
+        <span class="tag dark">03 / آيتم شوب</span>
+        <h2>ادعمه بكود الكريتور.</h2>
+        <p>استخدم الكود عند الشراء من آيتم شوب فورتنايت لدعم القناة.</p>
+      </div>
+      <button class="code" id="copy" type="button" aria-label="انسخ الكود">
+        <span class="code-val">SXB</span>
+        <span class="code-hint" id="hint">اضغط للنسخ</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="sec" id="play">
+    <div class="sec-head reveal"><span class="tag">04 / بونق</span><h2>اسمه بونق، فلازم تلعب.</h2></div>
+    <div class="arena reveal">
+      <div class="arena-bar"><span>أنت</span><b id="score">0 : 0</b><span>بونق</span></div>
+      <canvas id="pong" width="900" height="520"></canvas>
+      <p class="arena-help">اسحب بإصبعك أو حرّك الماوس أو استخدم الأسهم. أول من يصل إلى 7 يفوز.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="channels">
+    <div class="sec-head reveal"><span class="tag">05 / القنوات</span><h2>تابعه في كل مكان.</h2></div>
+    <div class="chan" id="chan"></div>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <div class="reveal">
+      <span class="tag">06 / للإعلانات</span>
+      <h2 class="big">أعمال وإعلانات؟</h2>
+      <a class="mail" href="mailto:SXB@powr.sa">SXB@powr.sa</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top"><span class="logo"><span>SXB</span><i></i></span><a href="#top">للأعلى ↑</a></div>
+  <p>موقع معجبين مستقل وغير رسمي، وليس تابعاً لشونق إكس بونق أو لأي جهة تمثله. الأرقام تقريبية ومأخوذة من حساباته العامة.</p>
+</footer>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pong.js"></script>
+</body>
+</html>
