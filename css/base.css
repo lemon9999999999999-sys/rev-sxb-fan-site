@@ -64,7 +64,7 @@ main,footer{position:relative;z-index:1}
 .sec{padding:clamp(70px,11vw,150px) var(--pad);max-width:1400px;margin:0 auto}
 .sec-head{margin-bottom:clamp(32px,5vw,64px)}
 .tag{
-  display:inline-block;font:500 14px/1 var(--num);letter-spacing:.08em;
+  display:inline-block;font:500 15px/1 var(--num);
   color:var(--lime);margin-bottom:18px;direction:rtl;
 }
 .tag.dark{color:var(--ink);opacity:.7}
